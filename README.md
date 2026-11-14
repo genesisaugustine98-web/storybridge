@@ -188,3 +188,10 @@ Guidance for anyone reusing this:
 - Lesson text generated for a teacher is theirs to use and adapt in class.
 - Fonts are Fraunces and Inter, served by Google Fonts under the SIL Open Font Licence.
 - If you add images or datasets, record their licence in a `NOTICE` file.
+
+---
+
+## Author
+
+**Genesis Koodanga Augustine** — developer and maintainer.
+Email: agkoodanga@bugcrowdninja.com · WhatsApp: +2349124352286
